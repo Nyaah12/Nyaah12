@@ -1,62 +1,43 @@
-# Hi there, I’m Nyasha 👋
+# Hi, I'm Nyasha
 
-**Data Analyst | Engineer at Heart | Lifelong Learner**
+**Operations & IT Support | Kraków, Poland**
 
----
+I'm an Engineering Management graduate moving into IT support and technical operations. I trained in Site Reliability Engineering with mthree, spent two and a half years in Trust & Safety operations at Cognizant, and now run day-to-day operations for a small company. This is where I keep my projects and study work.
 
-### 👤 About Me
+## Currently
 
-I’m a **Data Analyst** with a unique blend of engineering management expertise and sharp business acumen. I love uncovering actionable insights, building cool products, and constantly expanding my tech toolkit.
+- Studying for the **Cisco CCNA (200-301)** with Jeremy's IT Lab. Follow my progress in [ccna-study-notes](https://github.com/Nyaah12/ccna-study-notes)
 
-- 🎓 **Bachelor’s in Engineering Management**
-- 💡 **Driven by:** Helping others, building cool products, learning new tech, and always striving for both personal and professional growth.
+## Skills
 
----
+- **Systems & cloud:** Linux, AWS (EC2, IAM, CloudWatch), networking fundamentals, Docker and Kubernetes (basics)
+- **Monitoring & support:** Grafana, AWS CloudWatch, incident management, ITSM
+- **Scripting & data:** Python, SQL / MySQL, Bash, Git
+- **Reporting:** Excel, Power BI, Tableau
 
-### 🛠️ Top Skills & Tools
+## Projects
 
-- **Languages:** Python, SQL
-- **BI & Visualization:** Power BI, Tableau, Excel
-- **Cloud:** AWS (Certified)
-- **Other:** Engineering Management, Business Analysis
+| Project | What it is |
+|---|---|
+| [sql-sales-analytics](https://github.com/Nyaah12/sql-sales-analytics) | 12 MySQL analysis queries (window functions, CTEs, cohort retention, RFM segmentation) with a Tableau dashboard |
+| [My-SQL-Projects](https://github.com/Nyaah12/My-SQL-Projects) | Data cleaning and exploratory analysis of a 2022 tech layoffs dataset in MySQL |
+| [Cloud-Projects](https://github.com/Nyaah12/Cloud-Projects) | Visualising a 50,000-product Amazon dataset with Amazon S3 and QuickSight |
+| [sql-joins-aggregates-practice](https://github.com/Nyaah12/sql-joins-aggregates-practice) | SQL exercises on selects, joins and aggregates from my mthree training |
+| [ccna-study-notes](https://github.com/Nyaah12/ccna-study-notes) | My CCNA study log, notes and labs |
 
----
+**Team projects from mthree training**
 
-### 🌟 Certifications
+- [Rental House Finding App](https://github.com/leonkam/Rental_House_Finding_App)
+- [Logfile Monitoring & Visualization](https://github.com/rsmythrepo/logfile-monitoring-and-visualization)
 
-- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/2731bbbf-5887-4a42-8e31-e4dcf328aab1)
-- [Foundations of SRE](https://www.credly.com/badges/c9084caa-5881-4c9a-9478-3275b0d91513)
+## Certifications
 
----
+- AWS Certified Cloud Practitioner (2023–2026) and AWS Cloud Quest: Cloud Practitioner training (2026)
+- mthree Academy: Foundations of SRE and Financial Foundations (2024)
+- All badges on [Credly](https://www.credly.com/users/nyasha-mangwanda)
 
-### 🚀 Some Favorite Projects
+## Contact
 
-- [Nyasha Wellness App](https://github.com/Nyaah12/nyasha-wellness-app): Promoting healthy habits with data!
-- [SQL Joins & Aggregates](https://github.com/Nyaah12/SQL-Joins-Aggregates-Select-): Mastering SQL fundamentals for deeper insights.
-- [Rental House Finding App](https://github.com/leonkam/Rental_House_Finding_App): Making house hunting smarter.
-- [Logfile Monitoring & Visualization](https://github.com/rsmythrepo/logfile-monitoring-and-visualization): Real-time data at your fingertips.
-
----
-
-### 📊 Data Visualization Portfolio
-
-- [Tableau Public Portfolio](https://public.tableau.com/app/profile/nyasha.agbo/vizzes)
-
----
-
-### 🌐 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/nyasha-mangwanda-487075207/)
-- 📧 Email: happinessm844@gmail.com  
-
----
-
-### 🌱 Fun Fact / Motto
-
-> “Turning data into stories, and stories into solutions. 🚀”
-
----
-
-<!--
-**Let’s connect and build something awesome together!**
--->
+- [LinkedIn](https://www.linkedin.com/in/nyasha-mangwanda)
+- Email: happinessm844@gmail.com
+- [Tableau Public](https://public.tableau.com/app/profile/nyasha.agbo/vizzes)
